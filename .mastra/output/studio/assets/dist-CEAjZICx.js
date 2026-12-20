@@ -1,0 +1,1 @@
+export{t as json,n as jsonLanguage}from"./dist-D1b-a8tc.js";

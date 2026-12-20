@@ -1,0 +1,27 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "mastra": "^1.44.1",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "^4.0.99",
+    "@mastra/core": "^1.91.0",
+    "@mastra/duckdb": "^1.19.4",
+    "@mastra/libsql": "^1.35.1",
+    "@mastra/memory": "^1.45.0",
+    "@mastra/observability": "^1.25.3",
+    "dotenv": "^18.0.10",
+    "groq-sdk": "^1.6.0",
+    "zod": "^4.6.7"
+  },
+  "name": "-agentic-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build"
+  },
+  "type": "module"
+}
